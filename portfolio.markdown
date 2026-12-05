@@ -18,12 +18,12 @@ Designed and delivered a greenfield event-driven integration system on Azure to 
 
 ---
 
-#### Energie Data Services Nederland (EDSN) B.V. — Energy Sector
+#### <img src="/assets/images/logos/EDSN-logo.png" alt="EDSN logo" style="height: 30px; width: auto; vertical-align: middle; margin-right: 8px;">Energie Data Services Nederland (EDSN) B.V. — Energy Sector
 **Role:** Senior Software Engineer (Freelance) · Oct 2022 – Mar 2023 · Amersfoort, Netherlands
 
 Software engineering within the Dutch energy sector, using Kotlin and AWS.
 
-**Technologies:** Kotlin, AWS
+**Technologies:** Kotlin, AWS, Kafka, Kubernetes, MongoDB
 
 ---
 
