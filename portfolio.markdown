@@ -54,12 +54,12 @@ Led the integration of Telfort's fiber and copper infrastructure into KPN's plat
 
 ---
 
-#### <img src="/assets/images/logos/Hewlett_Packard_Enterprise-logo.png" alt="Hewlett Packard Enterprise logo" style="height: 30px; width: auto; vertical-align: middle; margin-right: 8px;">Hewlett Packard Enterprise (HPE) — Telfort Order Processing
+#### <img src="/assets/images/logos/Hewlett_Packard_Enterprise-logo.png" alt="Hewlett Packard Enterprise logo" style="height: 30px; width: auto; vertical-align: middle; margin-right: 8px;">Hewlett Packard (now Hewlett Packard Enterprise) — Telfort Order Processing
 **Role:** Senior Java Developer (Freelance) · Sep 2009 – Mar 2013 · Amsterdam, Netherlands
 
 Java development on Internet, IPTV and VoIP order processing for the Telfort brand.
 
-**Technologies:** Java, Spring Boot, PostgreSQL, Oracle, Kubernetes
+**Technologies:** Java, PostgreSQL, Oracle
 
 ---
 
