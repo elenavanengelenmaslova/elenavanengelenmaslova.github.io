@@ -51,19 +51,12 @@ Elena is available for new speaking engagements from **March 2027**. She is open
 
 ---
 
-## Upcoming Talks
-
-- [**J-Fall (November 12, 2026)**](https://jfall.nl/){:target="_blank" rel="noopener"} — Room 4, 16:55–17:45:
-  - *Beyond the Demo: Testing Strategies for Production AI Agents*
-
-- [**AWS UG Women Utrecht Meetup (November 24, 2026)**](https://www.meetup.com/aws-usergroup-women-utrecht/events/316922695/){:target="_blank" rel="noopener"} — Qstars IT, Nieuwegein, 20:00–20:30:
-  - *AI-Powered API Mocking with MockNest Serverless: An AWS 10,000 AIdeas Winner*
-
----
-
 ## Past Talks (Recorded)
 
-- [**J-Spring (June 4, 2026)**](https://devmio.nl/reader/player/j-spring-2026?Lesson=architecture-serverless-anywhere){:target="_blank" rel="noopener"} — Room 4, 11:35  
+- [**J-Fall (November 12, 2026)**](https://www.youtube.com/watch?v=5ecckGRru7U&t=2817s){:target="_blank" rel="noopener"}:  
+  *Beyond the Demo: Testing Strategies for Production AI Agents*
+
+- [**J-Spring (June 4, 2026)**](https://devmio.nl/reader/player/j-spring-2026?Lesson=architecture-serverless-anywhere){:target="_blank" rel="noopener"}:  
   *Clean Architecture for Serverless: Business Logic You Can Take Anywhere*
 
 - [**InfoQ Dev Summit Munich 2025 (October 15–16, 2025)**](https://devsummit.infoq.com/presentation/munich2025/clean-architecture-serverless-business-logic-you-can-take-anywhere){:target="_blank" rel="noopener"}:  

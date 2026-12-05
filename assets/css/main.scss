@@ -43,8 +43,12 @@ html {
 
 // Hero overlay — position and mirror background image so face is on the right
 .page__hero--overlay {
+  // Shorter hero (was 600px) so services and booking buttons show above the fold.
+  // Vertical position biased toward the top so the head stays in frame.
   background-position: center 22% !important;
-  min-height: 600px;
+  min-height: 420px;
+  // Pull the Consulting / Speaking cards closer to the hero
+  margin-bottom: 0.5em;
   transform: scaleX(-1);
 
   > * {
