@@ -6,15 +6,15 @@ classes: wide
 author_profile: true
 ---
 
-Senior Kotlin and cloud-native engineering embedded with your team. I design, deliver, and tech-lead event-driven, serverless, microservice, and AI-integrated systems on AWS and Azure for enterprise teams. I work in two formats, depending on what your team needs.
+Senior Kotlin or Java engineering for cloud-native systems on AWS and Azure. I design, deliver, and tech-lead event-driven, serverless, microservice, and AI-integrated systems for enterprise teams. I work in two formats, depending on what your team needs.
 
 ---
 
 ## Long-term consulting
 
-Sustained senior engineering leadership when a few weeks is not enough — architecting a platform from the ground up, driving a multi-quarter migration, or acting as a lead or senior engineer on your team over the long haul. Deeper ownership of your architecture, ongoing mentoring of your engineers, and a partner who stays invested across the full arc of the work.
+For standard long-term IT engagements of three or more months full time, I provide sustained senior engineering leadership — architecting a platform from the ground up, driving a multi-quarter migration, or acting as a lead or senior engineer on your team over the long haul. Deeper ownership of your architecture, ongoing mentoring of your engineers, and a partner who stays invested across the full arc of the work.
 
-**Pricing:** per hour.
+**Rates:** on request.
 
 **Availability:** from April 2027.
 
@@ -24,11 +24,11 @@ Sustained senior engineering leadership when a few weeks is not enough — archi
 
 ## Short-term projects
 
-Forward-deployed engineering when your team is at capacity but the deadline is not moving. I embed directly in your workflow, ramp up fast, deliver a focused, well-scoped outcome, and hand it back so your engineers can own and extend it. Up to two weeks full-time, or longer part-time.
+Project-based software engineering for a focused outcome. I can join your team to build a prototype in one sprint, build one feature to a deadline, or provide short-term, part-time senior engineering capacity.
 
-**Pricing:** per deliverable, or per hour.
+**Rates:** on request.
 
-**Availability:** at short notice.
+**Availability:** fractional support up to about 16 hours a week alongside a long-term assignment, or full-time for one sprint, such as a prototype in 1–2 weeks.
 
 [View Portfolio](/portfolio/){: .btn .btn--primary .btn--large}
 

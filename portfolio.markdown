@@ -32,7 +32,7 @@ Software engineering within the Dutch energy sector, using Kotlin and AWS.
 
 Built an event-driven serverless system on AWS that automated parcel processing and resource allocation using real-time IoT data. The platform enabled smarter route planning and reduced resource waste across PostNL's delivery network.
 
-**Technologies:** Kotlin, AWS Lambda, EventBridge, S3, DynamoDB, SNS, SQS, AppSync, CloudFront, Location Services, CloudWatch, AWS CDK
+**Technologies:** Kotlin, AWS Lambda, EventBridge, S3, DynamoDB, SNS, SQS, AppSync, CloudFront, Location Services, CloudWatch, AWS CDK (TypeScript)
 
 ---
 
