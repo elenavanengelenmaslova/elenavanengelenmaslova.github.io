@@ -24,7 +24,7 @@ For standard long-term IT engagements of three or more months full time, I provi
 
 ## Short-term projects
 
-Project-based software engineering for a focused outcome. I can join your team to build a prototype in one sprint, build one feature to a deadline, or provide fractional senior engineering capacity for a few weeks.
+Project-based software engineering for a focused outcome. I can join your team to build a prototype in one sprint, build one feature to a deadline, or provide short-term, part-time senior engineering capacity.
 
 **Rates:** on request.
 
